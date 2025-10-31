@@ -1,0 +1,6 @@
+test/emcu
+test/emcu_test_server
+test/test_emcu
+src/build/*
+src/sdkconfig.old
+src/sdkconfig.ci.esp32c2_xtal26m
